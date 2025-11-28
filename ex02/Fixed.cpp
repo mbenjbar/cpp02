@@ -8,7 +8,7 @@ Fixed::Fixed(const Fixed &other){*this = other;}
 
 Fixed::Fixed(const int nbr){fp_nbr = nbr * (1 << fract_bits);}
 
-Fixed::Fixed(const float nbr){fp_nbr = roundf(nbr * (1 << fract_bits));}
+Fixed::Fixed(const float nbr){fp_nbr = (int)roundf(nbr * (1 << fract_bits));}
 
 Fixed &Fixed::operator=(const Fixed &other)
 {
